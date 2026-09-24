@@ -55,6 +55,21 @@ npm install rate-limiter-middleware
 bun add rate-limiter-middleware
 # or
 pnpm add rate-limiter-middleware
+> **Note:** `rate-limiter-middleware` is not published to the npm registry yet.
+> Install directly from GitHub, which builds `dist/` via the package `prepare` script:
+>
+> ```bash
+> npm install github:Retsumdk/rate-limiter-middleware
+> ```
+>
+> Or clone and build manually:
+>
+> ```bash
+> git clone https://github.com/Retsumdk/rate-limiter-middleware.git
+> cd rate-limiter-middleware
+> npm install && npm run build
+> ```
+
 ```
 
 The only runtime dependency is `ioredis` (used only when you enable the Redis backend; the in-memory backend needs nothing).
